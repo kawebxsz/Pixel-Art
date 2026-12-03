@@ -1,12 +1,16 @@
 # 🎨 Pixel Art Editor
 
-A simple pixel art editor built with **HTML, CSS and JavaScript**.
+A browser-based pixel art editor built with **HTML, CSS and JavaScript**.
+
+<p align="center">
+  <a href="https://kawebxsz.github.io/Pixel-Art/">
+    <img src="https://img.shields.io/badge/🎨_OPEN_PIXEL_ART-8A2BE2?style=for-the-badge" alt="Open Pixel Art">
+  </a>
+</p>
 
 ## 🖌️ About the Project
 
-Pixel Art is a browser-based drawing tool that allows users to create pixel art using a customizable canvas.
-
-This project was developed to practice front-end development, JavaScript logic and DOM manipulation.
+Pixel Art is a simple drawing tool that allows users to create pixel art directly in their browser using a customizable canvas.
 
 ## ✨ Features
 
@@ -15,40 +19,30 @@ This project was developed to practice front-end development, JavaScript logic a
 - Color selection
 - Used colors palette
 - Canvas resizing
-- Simple and intuitive interface
+- Image export
 
 ## 🛠️ Technologies
 
-- **HTML5** — Application structure
-- **CSS3** — Styling and layout
-- **JavaScript** — Drawing logic and interactions
-
-## 📂 Project Structure
-
-```text
-Pixel-Art/
-├── index.html
-├── script.js
-└── style.css
-```
+- HTML5
+- CSS3
+- JavaScript
 
 ## 🚀 Getting Started
 
-1. Clone this repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/kawebxsz/Pixel-Art.git
 ```
 
-2. Open the project folder.
-3. Open `index.html` in your browser.
+Open `index.html` in your browser.
 
 ## 👨‍💻 Developer
 
 **Kawe Ribeiro**
 
-- GitHub: [@kawebxsz](https://github.com/kawebxsz)
+GitHub: [@kawebxsz](https://github.com/kawebxsz)
 
 ---
 
-*Created as a learning project to explore HTML, CSS and JavaScript.*
+*Developed as a learning project to practice front-end development.*
